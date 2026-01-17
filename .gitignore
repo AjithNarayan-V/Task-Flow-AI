@@ -1,0 +1,60 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+ENV/
+.eggs/
+*.egg-info/
+*.egg
+.pytest_cache/
+
+# Django
+*.log
+local_settings.py
+db.sqlite3
+media/
+staticfiles/
+
+# Node
+node_modules/
+dist/
+.pnp
+.pnp.js
+
+# Build
+build/
+*.tsbuildinfo
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+# .env.local
+# .env.*.local
+
+# Docker
+.docker/
+
+# Testing
+coverage/
+htmlcov/
+.coverage
+.coverage.*
+
+# Misc
+*.bak
+*.tmp
